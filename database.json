@@ -208,6 +208,16 @@
         "waste": "70.50",
         "total": "3499.38"
       }
+    },
+    {
+      "name": "Aditya Gola",
+      "email": "aditya.gola003@gmail.com",
+      "carbonFootprint": {
+        "transport": "9144.53",
+        "energy": "617.58",
+        "waste": "3514.25",
+        "total": "13276.35"
+      }
     }
   ]
 }

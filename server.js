@@ -2,6 +2,7 @@ const express = require('express');
 const cors = require('cors');
 const bodyParser = require('body-parser');
 const fs = require('fs');
+const path = require('path');
 
 const app = express();
 const PORT = 3000;
@@ -11,8 +12,12 @@ app.use(cors());
 
 // Middleware
 app.use(bodyParser.json());
-app.use(express.static('public'));  // Serve static files from the 'public' folder
+app.use(express.static(__dirname));  // Serve static files from the project root
 
+// Default route to index.html
+app.get('/', (req, res) => {
+    res.sendFile(path.join(__dirname, 'index.html'));
+});
 
 // Simulated database file
 const databaseFile = 'database.json';
