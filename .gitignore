@@ -1,6 +1,7 @@
 node_modules/
 OldBackups/
 Screenshots/
+Graphs/
 .DS_Store
 Thumbs.db
 .vscode/
